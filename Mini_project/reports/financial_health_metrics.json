@@ -1,0 +1,42 @@
+{
+  "roc_auc": 0.9194228845496962,
+  "classification_report": {
+    "at_risk": {
+      "precision": 0.9862091084028223,
+      "recall": 0.8627946127946128,
+      "f1-score": 0.9203831188266985,
+      "support": 3564.0
+    },
+    "healthy": {
+      "precision": 0.7021924482338612,
+      "recall": 0.9640468227424749,
+      "f1-score": 0.8125440451021846,
+      "support": 1196.0
+    },
+    "accuracy": 0.888235294117647,
+    "macro avg": {
+      "precision": 0.8442007783183417,
+      "recall": 0.9134207177685438,
+      "f1-score": 0.8664635819644415,
+      "support": 4760.0
+    },
+    "weighted avg": {
+      "precision": 0.9148469391670917,
+      "recall": 0.888235294117647,
+      "f1-score": 0.8932874187900349,
+      "support": 4760.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      3075,
+      489
+    ],
+    [
+      43,
+      1153
+    ]
+  ],
+  "test_size": 4760,
+  "train_size": 18919
+}
